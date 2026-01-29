@@ -1,0 +1,216 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+  transition: all 0.25s ease;
+}
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #132040, #0b1020);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #e5e7eb;
+}
+
+.container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  background: linear-gradient(180deg, #111827, #0b1020);
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+  border: 1px solid #1f2937;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 30px 70px rgba(0,0,0,0.7);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 14px;
+  color: #9ca3af;
+  margin-bottom: 24px;
+}
+
+/* Inputs */
+input, select, textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  background: #0f172a;
+  border: 1px solid #1f2937;
+  border-radius: 12px;
+  color: #e5e7eb;
+  font-size: 14px;
+}
+
+input:hover,
+select:hover,
+textarea:hover {
+  border-color: #4f46e5;
+}
+
+textarea {
+  min-height: 90px;
+  resize: none;
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 10px;
+  background: #2563eb;
+  border: none;
+  border-radius: 14px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(79,70,229,0.4);
+}
+
+/* Notice cards */
+.notice-card {
+  background: #0f172a;
+  border: 1px solid #1f2937;
+  border-radius: 12px;
+  padding: 16px;
+  margin-top: 14px;
+  position: relative;
+  animation: fadeUp 0.4s ease-in-out;
+}
+
+.notice-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+  border-color: #4f46e5;
+}
+
+.notice-card h3 {
+  color: #93c5fd;
+}
+
+.notice-card small {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+/* Header row for notice */
+.notice-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Image */
+.notice-img {
+  width: 100%;
+  margin-top: 10px;
+  border-radius: 10px;
+  max-height: 240px;
+  object-fit: cover;
+}
+
+.notice-img:hover {
+  transform: scale(1.05);
+}
+
+/* NEW badge */
+.new-badge {
+  background: #22c55e;
+  color: #022c22;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 8px;
+  margin-left: 8px;
+}
+
+/* ===== CLEAN DELETE ICON (FINAL FIX) ===== */
+.delete-icon-btn {
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: #ef4444;
+  opacity: 0.7;
+}
+
+.delete-icon-btn:hover {
+  opacity: 1;
+  transform: scale(1.2);
+  color: #dc2626;
+}
+
+/* Show delete icon only on hover */
+.notice-card .delete-icon-btn {
+  visibility: hidden;
+}
+
+.notice-card:hover .delete-icon-btn {
+  visibility: visible;
+}
+
+/* Home page cards */
+.home-card {
+  display: flex;
+  gap: 20px;
+  border: 1px solid #1f2937;
+  border-radius: 16px;
+  padding: 18px;
+  margin-bottom: 20px;
+  align-items: center;
+}
+
+.home-card:hover {
+  transform: scale(1.02);
+  border-color: #4f46e5;
+  background: #111827;
+}
+
+.home-card img {
+  width: 160px;
+  height: 120px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* Animations */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Desktop layout */
+@media (min-width: 1024px) {
+  .card {
+    max-width: 800px;
+  }
+}

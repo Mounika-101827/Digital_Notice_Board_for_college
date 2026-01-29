@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Notice Board</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<div class="container">
+  <div class="card">
+
+    <h1 class="board-title">Notice Board</h1>
+
+    <div class="form-group">
+  <label>Select Category</label>
+  <select id="categorySelect" onchange="filterNotices(this.value)">
+    <option value="">-- Select Category --</option>
+    <option value="All">All</option>
+    <option value="Holidays">Holidays</option>
+    <option value="Exams">Exams</option>
+    <option value="Club Events">Club Events</option>
+    <option value="Placements">Placements</option>
+    <option value="Circulars">Circulars</option>
+  </select>
+</div>
+
+<div id="noticeList" style="display:none;"></div>
+
+
+    
+
+
+  </div>
+</div>
+
+<script type="module" src="js/script.js"></script>
+</body>
+</html>
